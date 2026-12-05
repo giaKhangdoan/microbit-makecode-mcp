@@ -1,0 +1,55 @@
+{
+  "name": "microbit-makecode-mcp",
+  "version": "0.1.0",
+  "description": "MCP server that lets Claude and other AI agents write, test, save and flash BBC micro:bit programs in Microsoft MakeCode (makecode.microbit.org), right in your own browser",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "microbit",
+    "micro:bit",
+    "makecode",
+    "bbc-microbit",
+    "claude",
+    "blocks",
+    "education",
+    "webusb"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nguyenquocan0101/microbit-makecode-mcp.git"
+  },
+  "homepage": "https://github.com/nguyenquocan0101/microbit-makecode-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/nguyenquocan0101/microbit-makecode-mcp/issues"
+  },
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "microbit-makecode-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "smoke": "tsx scripts/smoke.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright": "^1.65.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
