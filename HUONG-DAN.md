@@ -54,3 +54,11 @@ Mở trang makecode.microbit.org trong trình duyệt, rồi nhắn cho Claude:
 - Trợ lý chỉ điều khiển trang web trong trình duyệt thầy cô, qua cửa sổ thầy cô đang mở.
 - Khi trợ lý **nạp chương trình xuống robot hoặc board**, hãy để thiết bị ở nơi trống và có người trông, vì thiết bị sẽ chạy thật.
 - Tắt "remote debugging" (bước 4) khi không dùng nếu thầy cô muốn.
+
+## Không muốn bấm "Allow" mỗi lần? (tuỳ chọn, làm 1 lần)
+
+1. Bấm đúp `mo-edge-robot.cmd` (chỉ một lần). Nó tạo icon **Edge Robot** trên Desktop và đặt sẵn cấu hình.
+2. Khởi động lại Claude.
+3. Từ nay chỉ cần mở icon **Edge Robot** (không cần chạy lại file cmd). Lần đầu, đăng nhập mBlock/Vinci trong cửa sổ đó; hồ sơ được giữ lại.
+
+Cửa sổ này tách khỏi Edge thường nên không có mật khẩu của bạn; đừng đăng nhập tài khoản quan trọng vào đó.
