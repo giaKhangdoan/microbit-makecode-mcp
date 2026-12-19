@@ -108,3 +108,7 @@ $env:MAKECODE_CDP_URL = "http://127.0.0.1:9333"; npm run smoke
 ## License
 
 [MIT](LICENSE)
+
+## For non-technical teachers
+
+[HUONG-DAN.md](HUONG-DAN.md) is a step-by-step guide in Vietnamese, with a double-click installer (`cai-dat.cmd`) that builds the server and prints the config to paste into Claude Desktop. The README's `npx microbit-makecode-mcp` line does not work yet (the package is not on npm): use this repository's installer instead.
